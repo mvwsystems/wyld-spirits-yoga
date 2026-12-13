@@ -14,5 +14,10 @@
 
 [[redirects]]
   from = "/michelle"
-  to = "/michelle.html"
-  status = 200
+  to = "/"
+  status = 302
+
+[[redirects]]
+  from = "/michelle.html"
+  to = "/"
+  status = 302
