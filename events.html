@@ -7,16 +7,16 @@
   <meta name="description" content="Upcoming yoga events across DFW — winery sessions, goat yoga, community pop-ups, and more.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400&family=Lato:wght@100;300;400;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Sacramento&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Sacramento&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>tailwind.config = { theme: { extend: { fontFamily: { sans: ['Lato', 'sans-serif'] } } } }</script>
+  <script>tailwind.config = { theme: { extend: { fontFamily: { sans: ['Lato', 'sans-serif'], serif: ['"Playfair Display"', 'Georgia', 'serif'], mono: ['Lato', 'sans-serif'] } } } }</script>
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
   <style>
     .font-serif  { font-family: 'Playfair Display', serif; }
     .font-script { font-family: 'Sacramento', cursive; }
-    .font-mono   { font-family: 'JetBrains Mono', monospace; }
+    .font-mono   { font-weight: 700; }
     body { font-family: 'Lato', sans-serif; background-color: #F5F0EA; color: #2C2018; }
     ::-webkit-scrollbar { width: 0.5rem; }
     ::-webkit-scrollbar-track { background: #F5F0EA; }
@@ -62,9 +62,9 @@
 <!-- PAGE HERO -->
 <header class="relative h-[60vh] w-full flex items-end justify-start pb-[8vh] px-[5vw] md:px-[10vw] overflow-hidden bg-[#2C2018]">
   <div class="absolute inset-0 w-full h-full">
-    <img src="images/outdoor.jpg" alt="Outdoor yoga event" class="w-full h-full object-cover object-center opacity-60">
+    <img src="images/community2.jpg" alt="Wyld Spirits group raising mugs after a winery class" class="w-full h-full object-cover object-[center_30%] opacity-90">
   </div>
-  <div class="absolute inset-0 bg-gradient-to-t from-[#2C2018] via-[#2C2018]/50 to-transparent"></div>
+  <div class="absolute inset-0 bg-gradient-to-t from-[#2C2018]/90 via-[#2C2018]/25 to-[#2C2018]/30"></div>
   <div class="relative z-10 text-[#FAF7F2]">
     <span class="font-mono text-sm tracking-widest text-[#C9B08A] uppercase mb-4 block">Events &amp; Gatherings</span>
     <h1 class="font-serif italic text-5xl md:text-7xl font-normal tracking-tight leading-none">Yoga beyond<br>the studio.</h1>
@@ -76,7 +76,7 @@
   <div class="max-w-5xl mx-auto">
     <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6 gs-reveal">
       <div>
-        <span class="font-mono text-sm tracking-widest text-[#C86B4A] uppercase mb-4 block">Upcoming</span>
+        <span class="font-mono text-sm tracking-widest text-[#A65639] uppercase mb-4 block">Upcoming</span>
         <h2 class="font-serif text-4xl md:text-6xl font-normal tracking-tight text-[#2C2018]">Upcoming Gatherings</h2>
         <p class="text-[#3D2B1F] text-lg font-light mt-3">Pop-ups, winery sessions, goat yoga, and community events across DFW.</p>
       </div>
@@ -87,10 +87,10 @@
       <!-- Featured Event -->
       <div class="gs-reveal bg-[#C9B08A]/20 border border-[#C9B08A]/50 rounded-[2rem] overflow-hidden flex flex-col hover:-translate-y-1 transition-transform duration-500">
         <div class="h-56 overflow-hidden">
-          <img src="images/hero.jpg" alt="Winery yoga event" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+          <img src="images/community1.jpg" alt="Group photo after a winery yoga class" loading="lazy" class="w-full h-full object-cover object-[center_35%] hover:scale-105 transition-transform duration-700">
         </div>
         <div class="p-8 md:p-10 flex flex-col flex-1">
-          <div class="font-mono text-sm md:text-base text-[#C86B4A] bg-[#C86B4A]/10 self-start px-3 py-1 rounded-full mb-6">Coming Soon · 2026</div>
+          <div class="font-mono text-sm md:text-base text-[#A65639] bg-[#C86B4A]/10 self-start px-3 py-1 rounded-full mb-6">Coming Soon · 2026</div>
           <h3 class="font-serif text-3xl md:text-4xl font-normal tracking-tight text-[#2C2018] mb-4">Sugar Ridge Winery Yoga</h3>
           <p class="text-[#3D2B1F] text-base md:text-lg font-light leading-relaxed mb-8 flex-1">Flow among the vines. A grounded practice followed by community connection. Tickets available through Sugar Ridge Winery.</p>
           <a href="mailto:Wyldspiritsyoga@gmail.com" class="group relative overflow-hidden w-full text-center bg-[#3F5D4A] text-[#FAF7F2] px-6 py-3.5 rounded-xl text-base font-normal tracking-wide hover:bg-[#2A3F32] transition-colors">Get Tickets</a>
@@ -100,10 +100,10 @@
       <!-- Goat Yoga -->
       <div class="gs-reveal bg-[#FAF7F2] border border-[#C9B08A]/30 rounded-[2rem] overflow-hidden flex flex-col hover:-translate-y-1 transition-transform duration-500 shadow-sm hover:shadow-md">
         <div class="h-56 overflow-hidden">
-          <img src="images/goat.jpg" alt="Goat yoga" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+          <img src="images/goat.jpg" alt="Goat standing on a participant's back during goat yoga" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
         </div>
         <div class="p-8 md:p-10 flex flex-col flex-1">
-          <div class="font-mono text-sm text-[#C86B4A] bg-[#C86B4A]/10 self-start px-3 py-1 rounded-full mb-6">Coming Soon</div>
+          <div class="font-mono text-sm text-[#A65639] bg-[#C86B4A]/10 self-start px-3 py-1 rounded-full mb-6">Coming Soon</div>
           <h3 class="font-serif text-3xl font-normal tracking-tight text-[#2C2018] mb-4">Goat Yoga</h3>
           <p class="text-[#3D2B1F] text-base md:text-lg font-light leading-relaxed mb-8 flex-1">You've heard about it. Now come experience it. Yoga with goats is exactly as fun as it sounds — and somehow also deeply calming.</p>
           <a href="mailto:Wyldspiritsyoga@gmail.com" class="w-full text-center border border-[#6B4F3F]/30 text-[#2C2018] px-6 py-3 rounded-xl text-base font-normal hover:bg-[#D8CFC4] transition-colors">Stay Updated</a>
@@ -113,10 +113,10 @@
       <!-- Workshops -->
       <div class="gs-reveal bg-[#FAF7F2] border border-[#C9B08A]/30 rounded-[2rem] overflow-hidden flex flex-col hover:-translate-y-1 transition-transform duration-500 shadow-sm hover:shadow-md">
         <div class="h-56 overflow-hidden">
-          <img src="images/school.jpg" alt="Indoor yoga workshop" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+          <img src="images/school.jpg" alt="Indoor yoga session in a gymnasium" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
         </div>
         <div class="p-8 md:p-10 flex flex-col flex-1">
-          <div class="font-mono text-sm text-[#C86B4A] bg-[#C86B4A]/10 self-start px-3 py-1 rounded-full mb-6">New Midlothian Space</div>
+          <div class="font-mono text-sm text-[#A65639] bg-[#C86B4A]/10 self-start px-3 py-1 rounded-full mb-6">New Midlothian Space</div>
           <h3 class="font-serif text-3xl font-normal tracking-tight text-[#2C2018] mb-4">Workshops &amp; More</h3>
           <p class="text-[#3D2B1F] text-base md:text-lg font-light leading-relaxed mb-8 flex-1">New workshops and events are in the works at our Midlothian office space. Stay tuned for announcements on themes, dates, and how to sign up.</p>
           <a href="mailto:Wyldspiritsyoga@gmail.com" class="w-full text-center border border-[#6B4F3F]/30 text-[#2C2018] px-6 py-3 rounded-xl text-base font-normal hover:bg-[#D8CFC4] transition-colors">Stay Updated</a>
@@ -130,7 +130,7 @@
         </div>
         <h3 class="font-serif text-2xl md:text-3xl font-normal tracking-tight text-[#2C2018] mb-4">More events brewing</h3>
         <p class="text-[#3D2B1F] text-base md:text-lg font-light leading-relaxed mb-8 max-w-xs">Sign up for our email list to be the first to know when new events drop. We announce fast and sell out faster.</p>
-        <a href="contact.html" class="font-mono text-sm tracking-widest text-[#C86B4A] uppercase hover:text-[#2C2018] transition-colors flex items-center gap-2">Join the List <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        <a href="contact.html" class="font-mono text-sm tracking-widest text-[#A65639] uppercase hover:text-[#2C2018] transition-colors flex items-center gap-2">Join the List <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
       </div>
     </div>
   </div>
