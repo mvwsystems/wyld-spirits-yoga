@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400&family=Lato:wght@100;300;400;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Sacramento&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { theme: { extend: { fontFamily: { sans: ['Lato', 'sans-serif'] } } } }</script>
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
@@ -21,7 +22,7 @@
     ::-webkit-scrollbar-track { background: #F5F0EA; }
     ::-webkit-scrollbar-thumb { background: #D8CFC4; border-radius: 1rem; }
     ::-webkit-scrollbar-thumb:hover { background: #C9B08A; }
-    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(calc(-50% - 0.75rem)); } }
     .animate-marquee { animation: marquee 40s linear infinite; }
     @keyframes spin-slow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     .spin-slow { animation: spin-slow 20s linear infinite; }
@@ -49,7 +50,7 @@
   </div>
   <div class="flex items-center gap-2">
     <a href="contact.html" class="hidden sm:inline-block bg-[#C86B4A] text-[#FAF7F2] px-5 py-2.5 rounded-full text-sm md:text-base font-normal tracking-wide border border-[#C86B4A]/20 hover:bg-[#A65639] transition-colors">Book a Class</a>
-    <button id="menu-toggle" class="lg:hidden p-2 rounded-full bg-[#FAF7F2]/10 hover:bg-[#FAF7F2]/20 transition-colors text-[#FAF7F2]" onclick="toggleMobileMenu()">
+    <button id="menu-toggle" class="lg:hidden p-2 rounded-full bg-[#FAF7F2]/10 hover:bg-[#FAF7F2]/20 transition-colors text-[#FAF7F2]" aria-label="Menu" onclick="toggleMobileMenu()">
       <i data-lucide="menu" class="w-5 h-5" id="menu-icon"></i>
     </button>
   </div>
@@ -147,9 +148,9 @@
   </div>
   <div class="relative z-10 max-w-5xl px-[5vw] text-center flex flex-col items-center">
     <p class="gs-reveal font-sans font-normal text-sm md:text-base tracking-[0.2em] text-[#C9B08A] uppercase mb-8 md:mb-12">Most yoga brands focus on: perfect poses, pristine studios, and Instagram aesthetics.</p>
-    <h2 class="gs-reveal font-serif italic text-4xl md:text-7xl lg:text-[6vw] leading-[1.2] text-[#FAF7F2] tracking-tight" style="font-weight:300;">
-      We focus on: showing up <br class="hidden md:block">exactly as you are —<br class="hidden md:block">
-      <span class="text-[#C86B4A]">on grass, on concrete,<br class="hidden lg:block"> with goats on your back.</span>
+    <h2 class="gs-reveal font-serif italic text-4xl md:text-6xl lg:text-7xl leading-[1.2] text-[#FAF7F2] tracking-tight" style="font-weight:300;text-wrap:balance;">
+      We focus on: showing up exactly as you are —<br class="hidden md:block">
+      <span class="text-[#C86B4A]">on grass, on concrete, with goats on your back.</span>
     </h2>
   </div>
 </section>
@@ -260,7 +261,7 @@
     <h2 class="font-mono text-sm tracking-widest text-[#C86B4A] uppercase">Words from the Community</h2>
   </div>
   <div class="relative w-full">
-    <div class="flex gap-6 animate-marquee" style="width:200%;">
+    <div class="flex gap-6 animate-marquee" style="width:max-content;">
       <div class="w-[300px] md:w-[400px] flex-shrink-0 bg-[#FAF7F2] p-8 rounded-[2rem] border border-[#D8CFC4]/50 shadow-sm">
         <i data-lucide="quote" class="w-8 h-8 text-[#C9B08A] mb-4 opacity-40"></i>
         <p class="font-serif text-[#2C2018] text-xl md:text-2xl leading-snug mb-6 tracking-tight">"Wyld Spirits made yoga feel approachable for the first time in my life. No judgment, just good energy."</p>
@@ -384,7 +385,7 @@
       </div>
     </div>
   </div>
-  <div class="mt-12 pt-8 border-t border-[#6B4F3F]/30 text-center font-mono text-xs text-[#3D2B1F] tracking-widest uppercase">
+  <div class="mt-12 pt-8 border-t border-[#6B4F3F]/30 text-center font-mono text-xs text-[#C9B08A]/80 tracking-widest uppercase">
     © 2026 Wyld Spirits Yoga — All rights reserved
   </div>
 </footer>
